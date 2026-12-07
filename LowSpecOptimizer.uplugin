@@ -1,0 +1,26 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Low-Spec Optimizer",
+	"Description": "Sets up a project and the assets added to it so Unreal runs well on a graphics card with little video memory (4 GB or so). Asks once when the editor starts; after that, textures and Nanite meshes you import are shrunk automatically.",
+	"Category": "Editor",
+	"CreatedBy": "American Digital LLC",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.3.0",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "LowSpecOptimizer",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}
